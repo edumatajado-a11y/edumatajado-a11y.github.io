@@ -1,0 +1,17 @@
+github
+
+git config --global user.name "edumatajado-a11y.github.io
+"
+git config --global user.email "edumatajado@gmail.com"
+el archivo html se uede abrir con el bloc de notas 
+git commit -m "creo el archivo html"
+en visual code cierre de exclamación y tabulador te genera el esqueleto de la página
+💡 En palabras simples:
+
+<!DOCTYPE html> → le dice al navegador que es una página HTML5.
+
+<html lang="en"> → el idioma de la página (puedes cambiarlo a "es").
+
+<head> → donde van los metadatos, el título, los estilos, etc.
+
+<body> → el contenido visible (texto, imágenes, botones, etc.).
